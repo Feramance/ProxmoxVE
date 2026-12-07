@@ -123,7 +123,6 @@ EOF
     msg_ok "Updated Certbot"
   fi
 
-  # Fresh installs wrote Certbot's warnings into the unit (#19329)
   if grep -q '^Environment=CERTBOT_VERSION=' /lib/systemd/system/npm.service && ! grep -qE '^Environment=CERTBOT_VERSION=[0-9][0-9.]*$' /lib/systemd/system/npm.service; then
     msg_info "Repairing npm.service"
     CERTBOT_VER=$(/opt/certbot/bin/certbot --version 2>&1 | awk '/^certbot [0-9]/{print $2; exit}' || true)
