@@ -35,7 +35,7 @@ function update_script() {
 
     msg_info "Stopping Service"
     systemctl stop suwayomi-server
-    msg_info "Stopped Service"
+    msg_ok "Stopped Service"
 
     fetch_and_deploy_gh_release "suwayomi-server" "Suwayomi/Suwayomi-Server" "binary"
 
