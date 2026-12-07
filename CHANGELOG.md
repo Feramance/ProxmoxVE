@@ -600,6 +600,14 @@ Exercise vigilance regarding copycat or coat-tailing sites that seek to exploit 
 
 </details>
 
+## 2026-12-07
+
+### 🚀 Updated Scripts
+
+  - #### 🐞 Bug Fixes
+
+    - romm: bump Node.js from 24 to 26 [@gantoine](https://github.com/gantoine) ([#19334](https://github.com/community-scripts/ProxmoxVE/pull/19334))
+
 ## 2026-12-06
 
 ### 🚀 Updated Scripts
